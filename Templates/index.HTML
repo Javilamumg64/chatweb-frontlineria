@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>FrontlinerIA</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="sidebar">
+        <h2>FrontlinerIA</h2>
+        <button onclick="createChat()">+ Nuevo chat</button>
+        <div id="chat-list"></div>
+    </div>
+
+    <div class="main">
+        <div id="chat-box"></div>
+
+        <div class="input-area">
+            <input id="message" placeholder="Escribe tu mensaje...">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
